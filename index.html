@@ -1,21 +1,41 @@
 <!doctype html>
 <html lang="en">
-  <head>
+
+<head>
     <meta charset="UTF-8" />
+
     <script>
-      try {
-        const theme = localStorage.getItem("portfolio-theme");
-        document.documentElement.setAttribute("data-theme", theme === "light" ? "light" : "dark");
-      } catch {
-        document.documentElement.setAttribute("data-theme", "dark");
-      }
+        try {
+            const theme = localStorage.getItem("portfolio-theme");
+            document.documentElement.setAttribute(
+                "data-theme",
+                theme === "light" ? "light" : "dark"
+            );
+        } catch {
+            document.documentElement.setAttribute("data-theme", "dark");
+        }
     </script>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Website Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+
+    <!-- Responsive -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ritwik-portfolio</title>
-  </head>
-  <body>
+
+    <!-- SEO -->
+    <meta name="description" content="Ritwik Dubey - MERN Stack Developer. Explore my projects, technical skills, experience, and web development portfolio." />
+
+    <meta name="theme-color" content="#080a12" />
+
+    <!-- Website Title -->
+    <title>Ritwik Dubey | MERN Stack Developer</title>
+</head>
+
+<body>
     <div id="root"></div>
+
     <script type="module" src="/src/main.jsx"></script>
-  </body>
+</body>
+
 </html>
