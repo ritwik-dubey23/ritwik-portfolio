@@ -1,0 +1,357 @@
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-section {
+    position: relative;
+    padding: 110px 7%;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background 0.35s ease, color 0.35s ease;
+    overflow: hidden;
+}
+
+.section-container {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   SECTION HEADING
+========================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.section-label {
+    display: inline-block;
+    color: var(--accent-light);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+}
+
+.section-title {
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    margin-bottom: 16px;
+}
+
+.section-title span {
+    background: var(--gradient-text);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.section-description {
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* =========================
+   CONTACT GRID
+========================= */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 55px;
+    align-items: start;
+}
+
+
+/* =========================
+   CONTACT INFO
+========================= */
+
+.contact-info {
+    padding: 35px;
+    border: 1px solid var(--border);
+    background: var(--glass);
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+}
+
+.contact-info h3 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    color: var(--text-primary);
+}
+
+.contact-info>p {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+
+/* =========================
+   CONTACT DETAILS
+========================= */
+
+.contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin-bottom: 25px;
+    text-decoration: none;
+    color: var(--text-primary);
+}
+
+.contact-detail>svg {
+    width: 21px;
+    height: 21px;
+    color: var(--accent-light);
+    flex-shrink: 0;
+}
+
+.contact-detail span {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.contact-detail small {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.contact-detail strong {
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+a.contact-detail:hover strong {
+    color: var(--accent-light);
+}
+
+
+/* =========================
+   SOCIAL LINKS
+========================= */
+
+.contact-socials {
+    display: flex;
+    gap: 13px;
+    margin-top: 35px;
+}
+
+.contact-socials a {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-primary);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface-subtle);
+    transition: all 0.3s ease;
+}
+
+.contact-socials a svg {
+    width: 19px;
+    height: 19px;
+}
+
+.contact-socials a:hover {
+    color: #ffffff;
+    background: #7055e8;
+    border-color: #7055e8;
+    transform: translateY(-4px);
+}
+
+
+/* =========================
+   CONTACT FORM
+========================= */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    padding: 35px;
+    border: 1px solid var(--border);
+    background: var(--glass);
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+}
+
+.contact-form label {
+    color: var(--text-primary);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px 16px;
+    margin-bottom: 23px;
+    color: var(--text-primary);
+    font-family: inherit;
+    font-size: 14px;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.contact-form input {
+    height: 50px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 130px;
+    line-height: 1.6;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: var(--text-muted);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--accent-light);
+    background: var(--glass);
+    box-shadow: 0 0 0 3px var(--ambient-purple);
+}
+
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+
+.contact-buttons {
+    display: flex;
+    gap: 14px;
+    margin-top: 5px;
+    flex-wrap: wrap;
+}
+
+.contact-buttons button {
+    flex: 1;
+    min-width: 180px;
+    min-height: 50px;
+    padding: 14px 18px;
+    border: none;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+/* Email Button */
+
+.email-btn {
+    color: #ffffff;
+    background: var(--gradient-primary);
+}
+
+.email-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-glow);
+}
+
+
+/* WhatsApp Button */
+
+.whatsapp-btn {
+    color: #ffffff;
+    background: #25d366;
+}
+
+.whatsapp-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.25);
+}
+
+.whatsapp-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .contact-info,
+    .contact-form {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .contact-section {
+        padding: 80px 5%;
+    }
+    .section-heading {
+        margin-bottom: 40px;
+    }
+    .section-title {
+        font-size: 34px;
+    }
+    .section-description {
+        font-size: 13px;
+    }
+    .contact-info,
+    .contact-form {
+        padding: 23px 19px;
+        border-radius: 16px;
+    }
+    .contact-info h3 {
+        font-size: 21px;
+    }
+    .contact-buttons {
+        flex-direction: column;
+    }
+    .contact-buttons button {
+        width: 100%;
+        min-width: 100%;
+    }
+    .contact-detail strong {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 380px) {
+    .section-title {
+        font-size: 29px;
+    }
+    .contact-info,
+    .contact-form {
+        padding: 19px 15px;
+    }
+}
