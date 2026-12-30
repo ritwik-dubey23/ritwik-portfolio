@@ -112,7 +112,7 @@ function ProjectSlideshow({ project }) {
         <motion.img
           key={project.images[active]}
           src={project.images[active]}
-          alt={`${project.title} project screenshot ${active + 1}`}
+          alt={`${project.title} - ${project.category} by Ritwik Dubey, screenshot ${active + 1}`}
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}

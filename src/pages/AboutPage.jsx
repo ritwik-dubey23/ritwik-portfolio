@@ -28,7 +28,7 @@ function AboutPage() {
           <motion.img
             className="about-profile-image"
             src="/profile.png"
-            alt="Ritwik Dubey"
+            alt="Ritwik Dubey - Full Stack Web Developer and React Developer"
             initial={{ opacity: 0, scale: 0.94 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}

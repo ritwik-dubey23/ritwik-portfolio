@@ -137,7 +137,7 @@ function Hero() {
           >
             <img
               src="/profile.png"
-              alt="Ritwik Dubey"
+              alt="Ritwik Dubey - MERN Stack Developer from Indore, India"
               className="hero-image"
             />
           </motion.div>
